@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 270 30% 98%;
+    --foreground: 260 25% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 260 25% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 25% 20%;
+
+    --primary: 262 60% 70%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 152 40% 85%;
+    --secondary-foreground: 160 30% 25%;
+
+    --muted: 270 20% 94%;
+    --muted-foreground: 260 10% 50%;
+
+    --accent: 25 80% 85%;
+    --accent-foreground: 25 50% 25%;
+
+    --destructive: 0 65% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 270 20% 90%;
+    --input: 270 20% 90%;
+    --ring: 262 60% 70%;
+
+    --radius: 1rem;
+
+    --sky: 200 70% 82%;
+    --sky-foreground: 200 50% 25%;
+    --rose: 340 60% 82%;
+    --rose-foreground: 340 40% 25%;
+    --lavender: 262 60% 82%;
+    --lavender-foreground: 262 40% 25%;
+    --mint: 152 50% 80%;
+    --mint-foreground: 152 35% 22%;
+    --peach: 25 80% 85%;
+    --peach-foreground: 25 50% 25%;
+
+    --sidebar-background: 270 30% 97%;
+    --sidebar-foreground: 260 25% 30%;
+    --sidebar-primary: 262 60% 70%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 20% 94%;
+    --sidebar-accent-foreground: 260 25% 20%;
+    --sidebar-border: 270 20% 90%;
+    --sidebar-ring: 262 60% 70%;
+  }
+
+  .dark {
+    --background: 260 25% 8%;
+    --foreground: 270 20% 92%;
+
+    --card: 260 25% 12%;
+    --card-foreground: 270 20% 92%;
+
+    --popover: 260 25% 12%;
+    --popover-foreground: 270 20% 92%;
+
+    --primary: 262 55% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 152 30% 20%;
+    --secondary-foreground: 152 40% 85%;
+
+    --muted: 260 20% 18%;
+    --muted-foreground: 260 10% 60%;
+
+    --accent: 25 50% 25%;
+    --accent-foreground: 25 80% 85%;
+
+    --destructive: 0 55% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 260 20% 20%;
+    --input: 260 20% 20%;
+    --ring: 262 55% 65%;
+
+    --sky: 200 50% 30%;
+    --sky-foreground: 200 70% 85%;
+    --rose: 340 40% 30%;
+    --rose-foreground: 340 60% 85%;
+    --lavender: 262 40% 30%;
+    --lavender-foreground: 262 60% 85%;
+    --mint: 152 35% 22%;
+    --mint-foreground: 152 50% 82%;
+    --peach: 25 40% 25%;
+    --peach-foreground: 25 70% 85%;
+
+    --sidebar-background: 260 25% 10%;
+    --sidebar-foreground: 270 20% 85%;
+    --sidebar-primary: 262 55% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 260 20% 18%;
+    --sidebar-accent-foreground: 270 20% 92%;
+    --sidebar-border: 260 20% 20%;
+    --sidebar-ring: 262 55% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Nunito', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-lavender {
+    background: linear-gradient(135deg, hsl(262 60% 82%), hsl(262 60% 70%));
+  }
+  .gradient-mint {
+    background: linear-gradient(135deg, hsl(152 50% 80%), hsl(152 50% 65%));
+  }
+  .gradient-peach {
+    background: linear-gradient(135deg, hsl(25 80% 85%), hsl(25 80% 72%));
+  }
+  .gradient-sky {
+    background: linear-gradient(135deg, hsl(200 70% 82%), hsl(200 70% 68%));
+  }
+  .gradient-rose {
+    background: linear-gradient(135deg, hsl(340 60% 82%), hsl(340 60% 70%));
+  }
+  .gradient-hero {
+    background: linear-gradient(135deg, hsl(262 60% 95%), hsl(200 70% 92%), hsl(152 50% 92%));
+  }
+}
